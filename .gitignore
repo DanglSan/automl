@@ -2,3 +2,6 @@ data/*
 models/*
 reports/*
 submissions/*
+catboost_info/*
+.vscode/*
+__pycache__/*
